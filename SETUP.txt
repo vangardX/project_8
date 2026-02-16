@@ -1,0 +1,80 @@
+nexfox
+===============================
+
+Thank you for downloading this blogging website template from nexfox.
+
+This project is built using:
+
+- React
+- Vite
+- TypeScript
+- Node.js
+- npm
+
+SYSTEM REQUIREMENTS
+--------------------------------
+
+Make sure you have the following installed:
+
+1. Node.js (Recommended: v18 or higher)   Download from:
+   https://nodejs.org
+
+To check if Node is installed:
+
+    node -v
+
+To check npm:
+
+    npm -v
+
+
+INSTALLATION STEPS
+--------------------------------
+
+1. Extract the project folder.
+
+2. Open terminal inside the project folder.
+
+3. Install dependencies:
+
+    npm install
+
+4. Start the development server:
+
+    npm run dev
+
+5. Open your browser and go to:
+
+    http://localhost:8080
+
+--------------------------------
+BUILD FOR PRODUCTION
+--------------------------------
+
+To create a production build:
+
+    npm run build
+
+To preview production build:
+
+    npm run preview
+
+
+
+SUPPORT
+--------------------------------
+
+For issues or support, contact:
+
+Email: amanrembersu13@gmail.com
+phone: +91 8010479236
+Platform: nexfox
+
+LICENSE
+--------------------------------
+
+This template is provided for personal and commercial use.
+Reselling or redistribution without permission is not allowed.
+
+
+Built with ❤️ by nexfox
